@@ -1,0 +1,26 @@
+paths:
+  raw_dir: "data_raw"
+  out_dir: "data_artifacts"
+
+fred:
+  api_key_env: "FRED_API_KEY"
+  series:        # add/remove freely
+    - id: "DGS2"     # 2Y Treasury constant maturity
+      name: "UST2Y"
+    - id: "DGS10"    # 10Y Treasury constant maturity
+      name: "UST10Y"
+    - id: "BAMLH0A0HYM2"   # ICE HY OAS (if enabled for your key)
+      name: "HY_OAS"
+
+treasury:
+  # Treasury par yield curve CSV (daily)
+  url: "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily_treasury_yield_curve_rates.csv"
+
+finra:
+  # For corporate bond EOD lookup you’ll likely stage CSV drops into data_raw/finra/
+  # (Because the BondCenter site is not a stable JSON API.)
+  manual_drop_dir: "data_raw/finra"   # place downloaded CSVs here
+
+sifma:
+  # Put downloaded SIFMA XLSX/CSV here (monthly stats etc.)
+  manual_drop_dir: "data_raw/sifma"

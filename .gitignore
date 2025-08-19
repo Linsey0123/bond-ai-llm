@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+.env
+.env.*
+*.sqlite3
+*.db
+*.log
+
+# Jupyter
+.ipynb_checkpoints
+
+# Data
+data_raw/
+data_artifacts/
+*.parquet
+*.csv
+*.xlsx
+*.json
+
+# Virtual envs
+.venv/
+env/
+venv/
+ENV/
+envs/
+
+# VSCode
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
